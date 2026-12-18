@@ -14,7 +14,7 @@
         "husky": "^9.1.7",
         "lint-staged": "^17.6.0",
         "prettier": "^3.9.10",
-        "purgecss-webpack-plugin": "^8.0.0",
+        "purgecss-webpack-plugin": "^9.1.0",
         "sass": "^1.106.1",
         "sass-loader": "^17.0.1",
         "webpack": "^5.112.0",
